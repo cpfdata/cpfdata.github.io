@@ -77,6 +77,9 @@ Kopycka, K., Kiersztyn, A., Sawiński, Z., Bieńkowski, S., & Sovpenchuk, V. (20
 
 Sommet, N., Lipps, O. (2025) **[A Primer on Fixed Effects and Fixed-Effects Panel Modeling Using R, Stata, and SPSS](https://doi.org/10.1177/25152459251392843?urlappend=%3Futm_source%3Dresearchgate.net%26utm_medium%3Darticle)**, Advances in Methods and Practices in Psychological Science
 
+Cheng H.-P., Yu R.-R., Tao H.-L. (2025) **[Retirement and Life Satisfaction: A Cross-Country Comparison](https://psfd.sinica.edu.tw/V2/?page_id=2836&lang=zh)**, Conference paper, Academia Sinica, Taipei
+
+Chang F.-B. (2025) **[Cross-National Differences in the Impact of First Childbirth on Parental Well-Being: Evidence from Six Countries](https://psfd.sinica.edu.tw/V2/?page_id=2836&lang=zh)**, Conference paper, Academia Sinica, Taipei
 
 **--- 2024 ---**
 
